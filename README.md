@@ -4,6 +4,4 @@
 
   <h1>Built with cob environment</h2>
 
-  <p>The fastest path from prompt to production with Gemini.</p>
-
 </div>
